@@ -1,10 +1,10 @@
 {
   "tools": {
-    "version": "1.1.0",
-    "url": "https://github.com/andre-lobo/Tarkov.Space_Downloads/releases/download/tools-v1.1.0/TarkovSpace_Tools.exe",
-    "sha256": "c7dd4a08d4ff2a5bee8aa87bef327fe016c1ee076a5f303ed8da4d750aca6b4a",
+    "version": "1.1.1",
+    "url": "https://github.com/andre-lobo/Tarkov.Space_Downloads/releases/download/tools-v1.1.1/TarkovSpace_Tools.exe",
+    "sha256": "763373092861201b8a93837a0200d9cdefdd7db539f5c9e145deec32f99050ed",
     "size": 4616192,
-    "publishedAt": "2026-12-29T15:19:28.347Z"
+    "publishedAt": "2026-12-29T15:28:03.532Z"
   },
   "desktop": {
     "version": "0.1.10",
