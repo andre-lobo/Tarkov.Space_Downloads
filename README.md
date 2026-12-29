@@ -6,6 +6,9 @@ companion with quests, items, barters, crafts, Hideout and maps in English and P
 Every app is published here, under [Releases](https://github.com/andre-lobo/Tarkov.Space_Downloads/releases).
 
 <!-- downloads:start -->
+| App | Version | Download | Size |
+| --- | --- | --- | --- |
+| **Tarkov.space Tools** | 1.1.0 | [TarkovSpace_Tools.exe](https://github.com/andre-lobo/Tarkov.Space_Downloads/releases/download/tools-v1.1.0/TarkovSpace_Tools.exe) | 4.4 MB |
 <!-- downloads:end -->
 
 All apps are free and made for Windows 10 and 11, 64-bit.
