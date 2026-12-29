@@ -38,9 +38,10 @@ for each map or time of day and switch between them with hotkeys while you play.
 one display or all of them, on all colors or each one separately, and imports the presets you
 already have in Gapa / Gamma Panel. Your normal colors come back when you close the app.
 
-**Raid Monitor** answers one question: you died as PMC and went back in as SCAV, is it the
-same raid? It compares the server of both matches and tells you right away, on screen and with
-a sound. It also keeps your last 10 matches and can send each raid to you on Discord.
+**Raid Monitor** shows which server you joined and compares it with your previous match. If
+your PMC died and you went back in as SCAV, it tells you whether the SCAV joined the raid
+your PMC was in, on screen and with a sound. It also keeps your last 10 matches and can send
+each raid to you on Discord.
 
 | Raid Vision | Raid Monitor |
 | --- | --- |
