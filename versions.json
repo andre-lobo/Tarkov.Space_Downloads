@@ -5,5 +5,12 @@
     "sha256": "c7dd4a08d4ff2a5bee8aa87bef327fe016c1ee076a5f303ed8da4d750aca6b4a",
     "size": 4616192,
     "publishedAt": "2026-12-29T15:19:28.347Z"
+  },
+  "desktop": {
+    "version": "0.1.10",
+    "url": "https://github.com/andre-lobo/Tarkov.Space_Downloads/releases/download/desktop-v0.1.10/TarkovSpaceDesktop-Setup.exe",
+    "sha256": "aa8b187a260fdd8456fa996988788480fc889d14864c0f4479bb72173e93c821",
+    "size": 1443857,
+    "publishedAt": "2026-12-29T15:24:07.555Z"
   }
 }
